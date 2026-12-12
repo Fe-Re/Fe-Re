@@ -1,15 +1,23 @@
-# 💫 About Me:
-I started my professional journey in the caregiving field, but over time I discovered my passion for technology and software development. Through consistent self-study—learning HTML, CSS, JavaScript, and Python and building small projects—I laid the foundation for a career change into IT.<br>In September 2025, I began my vocational training as an IT Specialist in Application Development at Robert Bosch GmbH. During the first two months, I completed several intensive seminars where I gained hands-on experience with JavaScript, C#, Python, and Express.js.<br>I am currently working with Angular, which I will continue focusing on until the end of March 2026
+<div align="center">
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header-v1.svg"/><img src="assets/header-v1.svg" alt="Felix Reisenhauer, IT Specialist in Application Development"/></picture>
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=fe-re&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=fe-re&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=fe-re&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<a href="https://www.codebyfelix.de"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/WEBSITE-0d1117?style=flat-square&logoColor=ffffff"/><img src="https://img.shields.io/badge/WEBSITE-ffffff?style=flat-square&logoColor=000000" alt="Website"/></picture></a>
+<a href="https://www.linkedin.com/in/felix-reisenhauer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINKEDIN-0d1117?style=flat-square&logo=linkedin&logoColor=ffffff"/><img src="https://img.shields.io/badge/LINKEDIN-ffffff?style=flat-square&logo=linkedin&logoColor=000000" alt="LinkedIn"/></picture></a>
+<a href="https://www.youtube.com/@cardboard-science"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/YOUTUBE-0d1117?style=flat-square&logo=youtube&logoColor=ffffff"/><img src="https://img.shields.io/badge/YOUTUBE-ffffff?style=flat-square&logo=youtube&logoColor=000000" alt="Cardboard Science on YouTube"/></picture></a>
 
----
-[![](https://visitcount.itsvg.in/api?id=fe-re&icon=9&color=11)](https://visitcount.itsvg.in)
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/about.svg"/><img src="assets/about.svg" alt="About Felix"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"/><img src="assets/projects.svg" alt="Cardboard Science and public repositories"/></picture>
+
+<div align="center">
+
+[Cardboard Science on YouTube](https://www.youtube.com/@cardboard-science) · [Weather-app](https://github.com/Fe-Re/Weather-app) · [Eat-N-Split](https://github.com/Fe-Re/Eat-N-Split) · [Pomedoro-Timer](https://github.com/Fe-Re/Pomedoro-Timer) · [login-form](https://github.com/Fe-Re/login-form) · [To-Do-List](https://github.com/Fe-Re/To-Do-List) · [Calculator](https://github.com/Fe-Re/Calculator) · [Quiz-App](https://github.com/Fe-Re/Quiz-App) · [Portfolio-Website](https://github.com/Fe-Re/Portfolio-Website)
+
+</div>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"/><img src="assets/stack.svg" alt="Technical stack"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/route.svg"/><img src="assets/route.svg" alt="Development timeline"/></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"/><img src="assets/footer.svg" alt="Current status"/></picture>
